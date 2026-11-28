@@ -1,0 +1,139 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user's Dhoni AI preferences and HUD configuration.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name shown in the HUD."
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["AUTO", "EN", "TE"],
+          "description": "Preferred conversation and voice language mode."
+        },
+        "voiceOutputEnabled": {
+          "type": "boolean",
+          "description": "Whether natural AI voice responses are enabled."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "displayName", "preferredLanguage", "voiceOutputEnabled", "createdAt", "updatedAt"]
+    },
+    "ChatSession": {
+      "title": "ChatSession",
+      "description": "A persistent Dhoni AI conversation thread belonging to a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the session owner."
+        },
+        "title": {
+          "type": "string",
+          "description": "Short descriptive title of the conversation session."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["AUTO", "EN", "TE"],
+          "description": "Active language mode for the session."
+        },
+        "lastMessagePreview": {
+          "type": "string",
+          "description": "Preview snippet of the most recent message."
+        },
+        "messageCount": {
+          "type": "integer",
+          "description": "Total number of messages stored in this session."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the session was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the session was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "title", "language", "lastMessagePreview", "messageCount", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "An individual user or Dhoni AI message inside a conversation session.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "sessionId": {
+          "type": "string",
+          "description": "Parent session document ID."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["USER", "ASSISTANT"],
+          "description": "Author of the message."
+        },
+        "content": {
+          "type": "string",
+          "description": "Message text content in English or Telugu."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["AUTO", "EN", "TE"],
+          "description": "Detected or selected language of the message."
+        },
+        "actionType": {
+          "type": "string",
+          "description": "Optional Android integration action type triggered by this message."
+        },
+        "actionLabel": {
+          "type": "string",
+          "description": "Optional human-readable label for the Android integration action."
+        },
+        "actionPayload": {
+          "type": "string",
+          "description": "Optional serialized payload for re-launching the Android action."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the message was created (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": ["userId", "sessionId", "role", "content", "language", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User preferences and HUD settings scoped strictly to the authenticated owner."
+    },
+    "/users/{userId}/sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/ChatSession" },
+      "description": "User-owned Dhoni AI chat history sessions."
+    },
+    "/users/{userId}/sessions/{sessionId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Ordered user and Dhoni AI messages belonging to a chat session."
+    }
+  }
+}

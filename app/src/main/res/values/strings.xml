@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dhoni AI</string>
+    <string name="dhoni_greeting">Hello Sir, DHONI is online. How can I help you?</string>
+    <string name="dhoni_brand_title">DHONI AI</string>
+    <string name="dhoni_subtitle">TACTICAL NEURAL INTERFACE // MK-VII</string>
+
+    <string name="nav_core">Core</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_systems">Systems</string>
+
+    <string name="auth_clearance_label">NEURAL LINK ACCESS</string>
+    <string name="auth_welcome_copy">Sign in with Google to sync chat history across devices, or continue as a guest with local on-device storage.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_continue_guest">Continue as Guest</string>
+    <string name="auth_guest_note">No account required • Preferences &amp; history saved locally</string>
+    <string name="auth_authenticating">Establishing Neural Link…</string>
+    <string name="auth_security_badge">FIREBASE APP CHECK • OPTIONAL CLOUD SYNC</string>
+
+    <string name="status_online">ONLINE</string>
+    <string name="status_offline">OFFLINE • LIMITED</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="offline_indicator_desc">Device is offline — limited functionality</string>
+    <string name="offline_limited_notice">Offline mode: Gemini AI and cloud sync are paused until connection returns. Local Android controls still work.</string>
+
+    <string name="lang_auto">AUTO</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_te">తెలుగు</string>
+    <string name="lang_hi">हिन्दी</string>
+
+    <string name="input_placeholder">Ask Dhoni (EN / తెలుగు / हिन्दी)…</string>
+    <string name="mic_content_desc">Toggle voice recognition</string>
+    <string name="send_content_desc">Send command</string>
+    <string name="voice_toggle_desc">Toggle AI voice response</string>
+    <string name="stop_speaking_desc">Stop speaking</string>
+    <string name="new_session_desc">Start new session</string>
+
+    <string name="mic_permission_denied">Microphone permission is required for voice recognition. You can enable it in Android Settings or type commands below.</string>
+    <string name="speech_not_available">Voice recognition service is unavailable on this device. Please type your command below.</string>
+
+    <string name="logs_header">MEMORY ARCHIVE</string>
+    <string name="logs_subtitle">Cloud-synced DHONI AI transcripts</string>
+    <string name="logs_subtitle_guest">Local on-device DHONI AI transcripts (Guest)</string>
+    <string name="logs_search_hint">Filter mission logs…</string>
+    <string name="logs_new_mission">New Session</string>
+    <string name="logs_empty_title">No archived transmissions yet</string>
+    <string name="logs_empty_body">Start a voice or text conversation in the Core console and DHONI will securely archive it here.</string>
+    <string name="logs_rename_title">Rename Session</string>
+    <string name="logs_delete_title">Purge Session Log?</string>
+    <string name="logs_delete_body">This permanently removes the conversation from your cloud archive.</string>
+
+    <string name="systems_header">ANDROID SYSTEMS</string>
+    <string name="systems_subtitle">Direct device command matrix &amp; security telemetry</string>
+    <string name="systems_quick_launch">TACTICAL APP INTEGRATIONS</string>
+    <string name="systems_bilingual_commands">VOICE COMMANDS (EN / తెలుగు / हिन्दी)</string>
+    <string name="systems_security_title">SECURITY &amp; API TELEMETRY</string>
+    <string name="systems_account_title">OPERATOR CLEARANCE</string>
+    <string name="systems_guest_title">Guest Mode (Local Only)</string>
+    <string name="systems_guest_copy">Your preferences and chat history are saved locally on this device. Sign in with Google anytime to back up and sync conversations to the cloud.</string>
+    <string name="systems_sign_out">Disconnect &amp; Sign Out</string>
+
+    <string name="action_execute">Execute</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <string name="attach_button_desc">Add photo or file attachment</string>
+    <string name="attach_menu_title">ATTACH TO DHONI AI</string>
+    <string name="attach_menu_subtitle">Upload photos for AI editing or documents for instant summaries</string>
+    <string name="attach_add_photos">Add Photos</string>
+    <string name="attach_add_photos_desc">JPG, JPEG, PNG, WEBP • AI photo editing &amp; enhancement</string>
+    <string name="attach_add_files">Add Files</string>
+    <string name="attach_add_files_desc">PDF, DOCX, TXT &amp; more • Summaries &amp; document Q&amp;A</string>
+    <string name="attach_remove_desc">Remove attachment</string>
+    <string name="attach_loading">Preparing attachment…</string>
+    <string name="attach_save_image">Save Photo</string>
+    <string name="attach_photo_placeholder">Describe edits (e.g., change background, enhance)…</string>
+    <string name="attach_file_placeholder">Ask about this file or tap Summary above…</string>
+
+    <string name="wake_word_on">WAKE: \"DHONI\" ON</string>
+    <string name="wake_word_off">WAKE: \"DHONI\" OFF</string>
+    <string name="wake_word_standby_status">SAY \"DHONI\" TO ACTIVATE</string>
+    <string name="voice_interrupt_label">Interrupt &amp; Speak</string>
+    <string name="voice_live_listening">Listening… Say \"Goodbye Dhoni\" or \"Stop\" to end</string>
+</resources>

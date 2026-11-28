@@ -1,0 +1,6 @@
+{
+  "name": "Dhoni AI",
+  "description": "Futuristic bilingual English and Telugu voice AI assistant powered by Gemini with glowing cyan arc reactor HUD, animated voice waveform, synced chat history, and Android app commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
